@@ -1,0 +1,7 @@
+translator
+file_creator
+command_executor
+prompt_improver
+task_manager
+module_generator
+general_chat
